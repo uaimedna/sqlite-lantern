@@ -31,7 +31,6 @@ $lang = array(
 	"unreadable" => "Unreadable",
 	"db_details" => "Database details",
 	"db_objects" => "Tables and views",
-	"upstream" => "Based on phpLiteAdmin",
 	"navigation" => "Location",
 	"actions" => "Database and table actions",
 	"logout" => "Logout",

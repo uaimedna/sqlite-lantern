@@ -4,6 +4,7 @@
 # INCLUDE phpliteadmin.config.sample.php
 # INCLUDE languages/lang_en.php
 # INCLUDE docs/noedit.txt | comment_lines
+# INCLUDE LICENSE | comment_lines
 
 # Include all class files
 # INCLUDE classes/*.php

@@ -39,11 +39,11 @@ if (is_readable($config_filename))
 
 //constants 1
 define("PROJECT", "SQLite Lantern");
-define("VERSION", "0.1.0");
+define("VERSION", "0.1.1");
 define("CODEMIRROR_URL", "https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.20/");
 define("FORCETYPE", false); //force the extension that will be used (set to false in almost all circumstances except debugging, possible values: false, "PDO", "SQLite3", "SQLiteDatabase")
 define("SYSTEMPASSWORD", $password); // Makes things easier.
-define('UPSTREAM_URL','https://github.com/phpLiteAdmin/pla');
+define('LICENSE_URL', 'https://github.com/uaimedna/sqlite-lantern#credits-and-license');
 define('PROJECT_BUGTRACKER_LINK','<a href="https://bitbucket.org/phpliteadmin/public/issues?status=new&status=open" target="_blank">https://bitbucket.org/phpliteadmin/public/issues?status=new&status=open</a>');
 
 // up here, we don't output anything. debug output might appear here which is catched by ob and thrown later
@@ -1685,7 +1685,7 @@ if(!$auth->isAuthorized())
 	echo "<input type='submit' value='".htmlencode($lang['login'])."' class='btn primary-button'>";
 	echo "<input type='hidden' name='login' value='true'>";
 	echo "</form></div><footer class='auth-footer'>";
-	echo "v".VERSION." &middot; <a href='".UPSTREAM_URL."'>".$lang['upstream']."</a>";
+	echo "v".VERSION;
 	echo "</footer></main></body></html>";
 	exit();
 }
@@ -3792,8 +3792,7 @@ echo "</div>";
 
 //- HTML: page footer
 echo "<footer class='workspace-footer'><span>".PROJECT." v".VERSION."</span>";
-echo "<a href='".UPSTREAM_URL."'>".$lang['upstream']."</a>";
-echo "<a href='https://www.gnu.org/licenses/gpl-3.0.html'>".$lang['license']."</a>";
+echo "<a href='".LICENSE_URL."'>".htmlencode($lang['license'])."</a>";
 echo "</footer>";
 echo $customTheme ? "</td></tr></table>" : "</main></div>";
 echo "<dialog class='cell-text-dialog' id='cell-text-dialog' aria-labelledby='cell-text-title'>";

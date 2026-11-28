@@ -39,4 +39,4 @@ To try the install locally, run `php -S 127.0.0.1:8000` from the folder containi
 
 SQLite Lantern is based on [phpLiteAdmin](https://github.com/phpLiteAdmin/pla/tree/3fa9fedad19dc407a1786f97ba2b18a3c7b803bc). See the [original credits and copyright notices](docs/header.txt).
 
-Licensed under the [GNU GPL v3 or later](LICENSE).
+You may copy, modify, and redistribute SQLite Lantern under the [GNU GPL v3 or later](LICENSE). The software is provided without warranty.
